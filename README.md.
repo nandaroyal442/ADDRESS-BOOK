@@ -1,0 +1,62 @@
+# Address Book Management System in C
+
+## Project Description
+The Address Book Management System is a menu-driven application developed using the C programming language. It allows users to store, manage, and organize contact information efficiently.
+
+The application supports adding, searching, editing, deleting, and listing contacts. It also provides file handling to save contact details permanently.
+
+## Features
+- Add new contacts
+- Search contacts by name, phone number, or email
+- Edit existing contact details
+- Delete contacts
+- Display all saved contacts
+- Validate name, phone number, and email
+- Prevent duplicate contact entries
+- Store contact details using file handling
+
+## Technologies Used
+- Programming Language: C
+- Concepts: Structures, Pointers, Functions
+- Dynamic Memory Allocation (where applicable)
+- File Handling
+- String Manipulation
+- Data Validation
+
+## Project Structure
+```text
+Address-Book/
+│
+├── main.c
+├── contact.c
+├── contact.h
+├── file.c
+├── populate.c
+└── contact.csv
+```
+
+## How to Compile and Run
+
+Compile the source files:
+
+```bash
+gcc *.c -o addressbook
+```
+
+Run the program:
+
+```bash
+./addressbook
+```
+
+## Learning Outcomes
+- Improved understanding of structures and functions in C
+- Practical implementation of file handling
+- Understanding of string operations and validation
+- Experience in developing menu-driven applications
+- Improved problem-solving and debugging skills
+
+## Author
+**Nanda Royal**
+
+GitHub: https://github.com/nandaroyal442
